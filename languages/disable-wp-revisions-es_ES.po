@@ -1,0 +1,11 @@
+msgid ""
+msgstr "Project-Id-Version: Disable WP Revisions 1.0.1\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Disable WP Revisions"
+msgstr "Desactivar las revisiones de WordPress"
+
+msgid "Disable WP Revisions is overridden by an existing WordPress configuration. Review wp-config.php or the plugin defining this setting."
+msgstr "Disable WP Revisions no puede cambiar la configuración existente de WordPress. Revisa wp-config.php o el plugin que controla este ajuste."
+
+msgid "Disable ordinary post revisions while preserving WordPress autosaves."
+msgstr "Desactiva las revisiones ordinarias de las entradas y conserva los autoguardados de WordPress."
